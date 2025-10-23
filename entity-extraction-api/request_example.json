@@ -1,0 +1,32 @@
+{
+    "entities": [
+      {
+        "name": "Tipo de documento",
+        "description": "Tipo de solicitud enviada. Los valores posibles son: Petición, Queja, Reclamo o Sugerencia."
+      },
+      {
+        "name": "Numero de documento",
+        "description": "Número de documento de la persona."
+      },
+      {
+        "name": "Nombres",
+        "description": "El nombre completo de la persona."
+      },
+      {
+        "name": "Apellidos",
+        "description": "Los apellidos de la persona."
+      },
+      {
+        "name": "Email",
+        "description": "Dirección de correo electrónico de la persona."
+      },
+      {
+        "name": "Telefono/Celular",
+        "description": "Número de telefono/celular de la persona. Si hay mas de uno, devolverlos en formato: telefono / celular."
+      },
+      {
+        "name": "Dirección",
+        "description": "Dirección del domicilio de la persona. En formato Calle, Número, Ciudad."
+      }
+    ]
+  }

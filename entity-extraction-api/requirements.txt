@@ -1,0 +1,13 @@
+# Environment & Framework
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+termcolor
+
+# Convert PDF to Image
+pdf2image
+pillow
+
+# Watsonx.ai
+ibm-watsonx-ai
